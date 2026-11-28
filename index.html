@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <link rel="stylesheet" href="normalize.css">
-   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="hero.css">
    <link rel="stylesheet" href="modal.css">
    <link rel="stylesheet" href="media.css">
    <link rel="stylesheet" href="nav.css">
@@ -71,7 +71,7 @@
                             <a href="#" class="iconslink"><ion-icon name="basket-outline"></ion-icon></a>
                         </div>
                         <div class="notifications">
-                            <a href="#" class="iconslink"><ion-icon name="notifications-outline"></ion-icon></a>
+                            <a href="#" class="iconslink" data-notifications><ion-icon name="notifications-outline"></ion-icon></a>
                         </div>
                         <div class="cabinet">
                             <a href="#" class="iconslink"><ion-icon name="person-outline"></ion-icon></a>
@@ -106,15 +106,10 @@
         </div>
     </header>
     <main>
-        <section>
-        <ul id="slides">
-            <li class="slide showing"></li>
-            <li class="slide"></li>
-            <li class="slide"></li>
-            <li class="slide"></li>
-            <li class="slide"></li>
-        </ul>
-    </section>
+        <section class="hero-banner">
+          <div class="hero-content"><p class="hero-kicker">Made with fire</p><h1>Burgers worth<br>breaking plans for.</h1><p class="hero-description">Juicy patties, fresh buns and sauces made in-house. Order your favourites and we’ll bring them hot.</p><div class="hero-actions"><a class="hero-button" href="menu.html">Explore menu</a><a class="hero-link" href="#popular">Popular picks</a></div></div>
+          <div class="hero-visual"><span class="hero-orbit"></span><img src="img/burgercombo/classiccombo.png" alt="Burger, fries and drink"><span class="hero-badge"><small>NEW</small>HOT</span></div>
+        </section>
     <!-- Инфо-карты -->
     <section class="section-info">
         <div class="container">
@@ -197,8 +192,8 @@
             </div>
           </div>
     </section>
-    <!-- Популярные комбо -->
-    <section>
+    <!-- Popular combo lunches -->
+    <section id="popular">
         <div class="outer-block" id="h2combo">
             <div class="inner-block"  id="h2combotext" >
               <h2 id="menu">Popular Combo Lunches</h2>
@@ -264,7 +259,7 @@
     <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
     <script src="modal.js"></script>
     <script src="scroll.js"></script>
-    <script src="slider.js"></script>
+    <div class="notification-panel" id="notification-panel" role="status" aria-live="polite"><div class="notification-panel-head"><strong>Notifications</strong><button type="button" data-close-notifications aria-label="Close notifications">×</button></div><p data-notification-text>No new notifications</p><small>Just now</small></div><script src="store.js"></script>
     <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 </body>

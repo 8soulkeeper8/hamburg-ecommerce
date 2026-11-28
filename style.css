@@ -450,7 +450,7 @@ select{
             margin: 0;
           }
           
-          @media (max-width: 768px) {
+          .header__top-rightdiv{gap:35px;white-space:nowrap}.header__top-rightdiv>a{white-space:nowrap;display:inline-block}.iconslink{position:relative;display:inline-flex;align-items:center}.iconslink i{position:absolute;right:-8px;top:-7px;background:#f30000;color:#fff;width:17px;height:17px;border-radius:50%;font-size:10px;font-style:normal;text-align:center;line-height:17px}.notification-panel{position:fixed;right:calc(20% + 35px);top:112px;width:280px;background:#fff;color:#222;border-top:4px solid #f30000;box-shadow:0 5px 18px rgba(0,0,0,.25);padding:14px 16px;z-index:100;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}.notification-panel-visible{opacity:1;visibility:visible;transform:translateY(0)}.notification-panel-head{display:flex;justify-content:space-between;align-items:center;font-size:15px}.notification-panel-head button{border:0;background:transparent;font-size:22px;color:#777;cursor:pointer}.notification-panel p{font-size:13px;color:#444;margin:12px 0 4px}.notification-panel small{font-size:11px;color:#999}.header__top select{width:auto}.menu-page{scroll-margin-top:20px}html{scroll-behavior:smooth}@media (max-width: 768px) {
             .footer-container {
               flex-wrap: wrap;
             }
